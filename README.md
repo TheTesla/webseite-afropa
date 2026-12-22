@@ -48,3 +48,7 @@ Eindeutige Titel und Beschreibungen, Canonical, Sitemap, RSS, schema.org (NGO, C
 ## Vorschau auf GitHub Pages
 
 `.github/workflows/pages.yml` veröffentlicht bei jedem Push und täglich einen als Entwurf gekennzeichneten Stand mit `noindex`. Einmalig: Settings > Pages > Source: **GitHub Actions**. Die Sicherheits-Header und Weiterleitungen aus `.htaccess` wirken dort nicht.
+
+## WordPress-Variante
+
+Siehe [wordpress/README.md](wordpress/README.md).

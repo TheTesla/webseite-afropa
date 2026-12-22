@@ -1,0 +1,195 @@
+{
+ "seiten": [
+  {
+   "pfad": "barrierefreiheit",
+   "titel": "Barrierefreiheit",
+   "beschreibung": "Stand der Barrierefreiheit dieser Website und Kontakt bei Hindernissen.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Alle sollen diese Website nutzen können. Wir orientieren uns an den WCAG 2.2, Stufe AA: Bedienung per Tastatur, Sprunglink, klare Überschriften, ausreichende Kontraste, helle und dunkle Darstellung, kein JavaScript.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Eine vollständige Prüfung mit Screenreader steht noch aus.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Stößt du auf ein Hindernis? Schreib an <a href=\"mailto:verein@afropa.org\">verein@afropa.org</a>.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Angaben zur Zugänglichkeit des Weltclubs vor Ort (Eingang, Stufen, Toiletten).</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "beratung",
+   "titel": "Migrationsberatung Dresden-Nord",
+   "beschreibung": "Kostenlos ohne Termin zur offenen Sprechzeit: Migrationssozialarbeit für Geflüchtete rechts der Elbe, Mittwoch und Freitag im Weltclub.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Unsere Migrationssozialarbeit (MSA) berät Menschen, die im Zusammenhang mit Flucht und Asyl nach Deutschland gekommen sind.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Offene Sprechzeit ohne Termin</h2>\n<!-- /wp:heading --><!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Tag</th><th>Zeit</th></tr></thead><tbody><tr><td>Mittwoch</td><td>9–12 und 14–16 Uhr</td></tr><tr><td>Freitag</td><td>9–12 Uhr</td></tr></tbody></table></figure>\n<!-- /wp:table --><!-- wp:paragraph -->\n<p>Integrationsbüro im Weltclub, Königsbrücker Straße 13. Termine nach Vereinbarung: <a href=\"tel:+4935185098717\">0351 8509 8717</a>.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Wobei wir helfen</h2>\n<!-- /wp:heading --><!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Ankommen: Anmeldung, Bus und Bahn, Konto, Dresden-Pass</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Arbeit: Anerkennung von Abschlüssen, Vermittlung</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Aufenthalt und Rückkehrberatung</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Familie, Geld und Schulden, Gesundheit</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Sprache, Schule und Bildung</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Wohnen: Unterkunft, Mietrecht, Wohnungssuche, Konflikte</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Zuständigkeit</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Klotzsche, Loschwitz, Neustadt, Pieschen, Langebrück, Schönborn, Schönfeld-Weißig und Weixdorf.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Kontakt</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Regionalkoordination: Kristin Müller, <a href=\"tel:+4915227538435\">0152 2753 8435</a>, <a href=\"mailto:mueller@afropa.org\">mueller@afropa.org</a></p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Beratungssprachen und Fördermittelgeber samt vorgeschriebenen Förderhinweisen.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "cafe-glueck",
+   "titel": "Café Glück",
+   "beschreibung": "Das Café von Afropa e.V. in der Alaunstraße 11: Kaffee aus Kamerun, Mittagstisch und hausgemachter Kuchen.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Unser Café Glück liegt in der Alaunstraße 11, 01099 Dresden, wenige Schritte vom Weltclub.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Die Kaffeebohnen kommen aus Kamerun, importiert von der Dresdner Firma bòŋàbee. Die Küche ist von Mittel- und Südamerika, Mosambik, Madagaskar und Portugal inspiriert: Suppen, Mittagstisch, Kuchen und Kekse.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Reservierungen und Catering: <a href=\"mailto:cafeglueck@afropa.org\">cafeglueck@afropa.org</a></p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Öffnungszeiten. Die bisherige Website nennt drei verschiedene Angaben.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "datenschutz",
+   "titel": "Datenschutzerklärung",
+   "beschreibung": "Wie Afropa e.V. auf dieser Website mit personenbezogenen Daten umgeht: keine Cookies, kein Tracking.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Verantwortlicher</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Afropa e.V., Königsbrücker Straße 13, 01099 Dresden, Telefon 0351 2780 8752, <a href=\"mailto:verein@afropa.org\">verein@afropa.org</a></p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Datenschutzbeauftragte*r mit Kontaktdaten (Pflicht nach § 38 BDSG ab 20 Personen, die ständig Daten automatisiert verarbeiten).</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Kurz gesagt</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und bindet keine Inhalte fremder Server ein.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Server-Protokolle</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Beim Aufruf verarbeitet unser Hosting-Anbieter technisch notwendige Daten: IP-Adresse, Zeitpunkt, aufgerufene Adresse, Statuscode, Datenmenge, verweisende Seite und Browserkennung. Zweck ist die sichere Auslieferung der Website, Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Name und Anschrift des Hosting-Anbieters, Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO), tatsächliche Löschfrist der Protokolle, ggf. Drittlandübermittlung.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">E-Mail und Telefon</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Wenn du uns kontaktierst, verarbeiten wir deine Angaben, um dein Anliegen zu beantworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Wir löschen sie, sobald das Anliegen erledigt ist und keine Aufbewahrungspflicht besteht. Schick uns bitte keine sensiblen Angaben (etwa zu Aufenthalt oder Gesundheit) per unverschlüsselter E-Mail, sondern besprich sie in der Sprechstunde.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Spenden</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Bei Spenden verarbeiten wir die Überweisungsdaten und, für eine Quittung, deine Anschrift (Art. 6 Abs. 1 lit. b und c DSGVO). Buchungsbelege bewahren wir für die gesetzlichen Fristen auf.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Links zu anderen Diensten</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Instagram, Facebook, PayPal und OpenStreetMap sind nur verlinkt. Daten erhalten diese Anbieter erst, wenn du einen Link öffnest.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Deine Rechte</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und <strong>Widerspruch</strong> gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 15–21 DSGVO). Eine erteilte Einwilligung kannst du jederzeit für die Zukunft widerrufen.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Du kannst dich bei einer Aufsichtsbehörde beschweren, zum Beispiel bei der Sächsischen Datenschutz- und Transparenzbeauftragten, Maternistraße 17, 01067 Dresden, <a href=\"mailto:post@sdtb.sachsen.de\">post@sdtb.sachsen.de</a>.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Stand: Dezember 2026</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "impressum",
+   "titel": "Impressum",
+   "beschreibung": "Anbieterkennzeichnung von Afropa e.V.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Angaben nach § 5 DDG</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Afropa – Verein für afrikanisch-europäische Verständigung e.V.<br>Königsbrücker Straße 13<br>01099 Dresden</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Vertreten durch den Vorstand: Emiliano Chaimite (Vorsitzender), Marita Schieferdecker-Adolph (stellvertretende Vorsitzende)</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Vertretungsberechtigung nach § 26 BGB laut Satzung und Registerauszug prüfen.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Kontakt</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Telefon: 0351 2780 8752<br>E-Mail: <a href=\"mailto:verein@afropa.org\">verein@afropa.org</a></p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Register</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Vereinsregister, Amtsgericht Dresden, VR 4377</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Umsatzsteuer- oder Wirtschafts-Identifikationsnummer, falls vorhanden.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Verantwortlich nach § 18 Abs. 2 MStV</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Emiliano Chaimite, Königsbrücker Straße 13, 01099 Dresden</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "jorge-gomondai",
+   "titel": "Jorge Gomondai",
+   "beschreibung": "Gedenken an Jorge Gomondai, 1991 in Dresden nach einem rassistischen Angriff gestorben.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Jorge Gomondai wurde 1962 in Chimoio in Mosambik geboren und kam 1981 als Vertragsarbeiter in die DDR. Er arbeitete im Dresdner Schlachthof.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Am Ostersonntag 1991 beleidigte und schlug ihn eine Gruppe Jugendlicher in einer Straßenbahn aus rassistischen Motiven. Er stürzte aus der fahrenden Bahn und starb wenige Tage später an seinen Verletzungen. Die Urteile im Prozess 1993 fielen vergleichsweise milde aus.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Seit April 1993 erinnert ein Gedenkstein am Albertplatz an ihn. 2007 wurde der Platz nahe dem Tatort als Jorge-Gomondai-Platz eingeweiht.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ein Haus für seine Mutter</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Der Bau eines Hauses für Luise Nhandima Gomondai in Mosambik begann mit Unterstützung von Afropa und anderen, stockte jedoch mangels Geld.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Aktueller Stand des Hausbaus und ob der Spendenaufruf noch gilt.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "mitmachen",
+   "titel": "Mitmachen",
+   "beschreibung": "Ehrenamtlich im Weltclub und in den Projekten von Afropa e.V. mitarbeiten.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Ob Café, Veranstaltungen, Kinderprojekt oder Vernetzung: Wir freuen uns über Unterstützung.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Schreib uns kurz, wer du bist, was dich interessiert und wann du Zeit hast.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p><a href=\"mailto:verein@afropa.org?subject=Ich%20m%C3%B6chte%20mitmachen\">E-Mail zum Mitmachen schreiben</a></p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Oder ruf an: <a href=\"tel:+4935127808752\">0351 2780 8752</a>. Du kannst uns auch mit einer <a href=\"/spenden/\">Spende</a> helfen.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "projekte",
+   "titel": "Projekte",
+   "beschreibung": "Projekte von Afropa e.V. in Dresden und Uganda.",
+   "reihenfolge": 0,
+   "inhalt": ""
+  },
+  {
+   "pfad": "spenden",
+   "titel": "Spenden",
+   "beschreibung": "Unterstütze Afropa e.V. per Überweisung oder PayPal.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Überweisung</h2>\n<!-- /wp:heading --><!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Angabe</th><th>Wert</th></tr></thead><tbody><tr><td>Empfänger</td><td>Afropa e.V.</td></tr><tr><td>IBAN</td><td>DE78 8509 0000 3566 3210 08</td></tr><tr><td>BIC</td><td>GENODEF1DRS</td></tr><tr><td>Bank</td><td>Volksbank Dresden-Bautzen eG</td></tr></tbody></table></figure>\n<!-- /wp:table --><!-- wp:paragraph -->\n<p>Abzugsfähige Quittungen stellen wir auf Wunsch aus. Gib dafür deine Anschrift an.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">PayPal</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p><a href=\"https://paypal.me/afropaev\">Über PayPal spenden</a> – du verlässt damit unsere Website, es gelten die Datenschutzhinweise von PayPal.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Stand der Gemeinnützigkeit (Freistellungsbescheid), bevor mit Spendenquittungen geworben wird.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "ueber-uns",
+   "titel": "Über uns",
+   "beschreibung": "Afropa e.V. wurde 2003 von Afrikaner*innen und Dresdner*innen gegründet. Ziele, Arbeitsfelder und Vorstand.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Afropa – Verein für afrikanisch-europäische Verständigung e.V. entstand 2003 in Dresden, gegründet von hier lebenden Afrikaner*innen und weiteren Dresdner*innen. Aus dem Ehrenamt ist ein Träger mit rund 40 Mitarbeitenden geworden.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Was uns antreibt</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Menschen unterschiedlicher Herkunft sollen Raum haben, gemeinsam aktiv zu werden und einander besser zu verstehen.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Arbeitsfelder</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Soziokultur, soziale Arbeit, Entwicklungszusammenarbeit, Bildung, Vernetzung, Stadtteilarbeit und Integration. Wir vertreten die Interessen von Menschen mit Migrations- und Fluchtgeschichte und stärken Schwarze Frauen.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Vorstand</h2>\n<!-- /wp:heading --><!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Emiliano Chaimite, Vorsitzender und Geschäftsführer</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Marita Schieferdecker-Adolph, stellvertretende Vorsitzende</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Dr. Hussein Jinah</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Luis Mazuze</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Victoria Mazuze</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Erinnerung</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Die Erinnerung an <a href=\"/jorge-gomondai/\">Jorge Gomondai</a> ist Teil unserer Arbeit.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "weltclub",
+   "titel": "Weltclub & Café",
+   "beschreibung": "Interkulturelles Zentrum mit Tagescafé, Veranstaltungsraum und Hof, Königsbrücker Straße 13. Café freitags und samstags 17–23 Uhr.",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Der Weltclub ist unser Haus in der Neustadt. Wer hier herkommt, kann Kaffee trinken, spielen, zuhören, tanzen oder selbst etwas auf die Beine stellen.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Weltclub Café</h2>\n<!-- /wp:heading --><!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Tag</th><th>Geöffnet</th></tr></thead><tbody><tr><td>Freitag</td><td>17–23 Uhr</td></tr><tr><td>Samstag</td><td>17–23 Uhr</td></tr></tbody></table></figure>\n<!-- /wp:table --><!-- wp:paragraph -->\n<p>Es gibt Kaffee und kalte Getränke, Tischspiele und WLAN. Alle sind willkommen.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Räume nutzen</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Initiativen und Gruppen, die sich für ein gutes Miteinander der Kulturen einsetzen, können unsere Räume für Treffen und Veranstaltungen nutzen. Schreibt uns an <a href=\"mailto:verein@afropa.org\">verein@afropa.org</a> oder ruft an: <a href=\"tel:+4935127808752\">0351 2780 8752</a>.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Unter einem Dach</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Neben Café und Veranstaltungsraum gibt es hier die Vereinsverwaltung, Beratungsräume mit dem Integrationsbüro Dresden-Nord und einen Hof für den Sommer.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Anfahrt</h2>\n<!-- /wp:heading --><!-- wp:paragraph -->\n<p>Königsbrücker Straße 13, 01099 Dresden, nahe Albertplatz (Straßenbahn 3, 6, 7, 8, 11). <a href=\"https://www.openstreetmap.org/search?query=K%C3%B6nigsbr%C3%BCcker%20Stra%C3%9Fe%2013%2C%2001099%20Dresden\">Auf OpenStreetMap ansehen</a></p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "start",
+   "titel": "Start",
+   "beschreibung": "",
+   "reihenfolge": 0,
+   "inhalt": "<!-- wp:html -->\n<p class=\"lead\">Der Weltclub ist das interkulturelle Zentrum von Afropa e.V.: Café, Bühne, Treffpunkt und Beratung unter einem Dach, seit 2003 von Menschen aus Afrika und Dresden getragen und weitergebaut.</p><p><a class=\"btn\" href=\"/veranstaltungen/\">Termine ansehen</a><a class=\"btn alt\" href=\"/beratung/\">Beratung finden</a></p><ul class=\"grid\"><li class=\"card\"><h2>Weltclub Café</h2><p><strong>Freitag und Samstag, 17–23 Uhr</strong><br>Königsbrücker Straße 13</p><p><a href=\"/weltclub/\">Mehr zum Weltclub</a></p></li><li class=\"card\"><h2>Offene Sprechzeit</h2><p><strong>Mittwoch 9–12 und 14–16 Uhr<br>Freitag 9–12 Uhr</strong></p><p><a href=\"/beratung/\">Migrationssozialarbeit Dresden-Nord</a></p></li><li class=\"card\"><h2>Café Glück</h2><p>Kaffee aus Kamerun und Küche aus mehreren Kontinenten, Alaunstraße 11.</p><p><a href=\"/cafe-glueck/\">Zum Café Glück</a></p></li></ul><h2>Migration ist Teil der Lösung</h2><p class=\"lead\">Wir verstehen uns auch als politische Stimme für Menschen mit Migrations- und Fluchtgeschichte in Dresden. <a href=\"/ueber-uns/\">Wofür wir stehen</a></p><h2>Unterstützen</h2><p><a class=\"btn\" href=\"/spenden/\">Spenden</a><a class=\"btn alt\" href=\"/mitmachen/\">Ehrenamtlich mitmachen</a></p>\n<!-- /wp:html -->"
+  },
+  {
+   "pfad": "projekte/abgeschlossene-projekte",
+   "titel": "Frühere Projekte",
+   "beschreibung": "Von Sofa Tour bis Global Players: eine Auswahl unserer früheren Projekte.",
+   "reihenfolge": 5,
+   "inhalt": "<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Powerful Women of Color</strong> (seit 2020, gefördert vom Freistaat Sachsen): Treffen, Beratung, Bildung und Vernetzung.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Samo.fa</strong> (in Dresden seit 2016): Stärkung Ehrenamtlicher aus Migrantenorganisationen in der Arbeit mit Geflüchteten.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Im&amp;ExportMoves</strong> (2019): Tanztheater mit MultiMoves.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Sofa Tour</strong> (2015): Geflüchtete erzählten ihre Geschichten, auch in Schulen.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Global Players</strong> (2013/2014): Trickfilme mit Figuren aus Abfallmaterial.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Afrika heute</strong> (2013): Veranstaltungsreihe zum zehnjährigen Bestehen.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>P@chwork</strong>: selbstorganisierter Raum für Migrant*innen und Geflüchtete.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Fliegender Teppich</strong>: Märchen aus Afrika und Europa.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Prüfen, welche dieser Projekte wirklich beendet sind.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "projekte/ausstellungen-und-konzerte",
+   "titel": "Ausstellungen und Konzerte",
+   "beschreibung": "Konzerte, Ausstellungen, Film- und Spieleabende im Weltclub.",
+   "reihenfolge": 4,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Konzerte, Ausstellungen, Karaoke, Film- und Spieleabende und die Interkulturellen Tage: Im Weltclub ist regelmäßig etwas los. Die Termine stehen im <a href=\"/veranstaltungen/\">Kalender</a>.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Fotos und Plakate, nur mit Nutzungsrechten und Einwilligung erkennbarer Personen.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "projekte/kigra",
+   "titel": "KIGRA – Kinder gegen Rassismus",
+   "beschreibung": "Weltclub Kids: Hilfe für Kinder und Jugendliche, die Rassismus erleben.",
+   "reihenfolge": 3,
+   "inhalt": "<!-- wp:paragraph -->\n<p>KIGRA richtet sich an Kinder und Jugendliche, die in Schule oder Verein rassistische Sprüche erleben.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Wir sprechen darüber, was Rassismus ist, wie man ihn erkennt, warum er sich verbreitet und wie man Falschmeldungen entlarvt. Wir unterstützen auch bei Konflikten in Klasse oder Verein.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p><strong>Info und Anmeldung:</strong> Victoria L. Mazuze, <a href=\"mailto:v.mazuze@afropa.org\">v.mazuze@afropa.org</a></p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "pfad": "projekte/solidarity-womens-club",
+   "titel": "Solidarity Women's Club",
+   "beschreibung": "Frauenprojekt mit Veranstaltungen, Workshops, Seminaren und Trainings.",
+   "reihenfolge": 2,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Der Solidarity Women&rsquo;s Club stärkt Solidarität und Gemeinschaft unter Frauen, mit Veranstaltungen, Workshops, Seminaren und Trainings.</p>\n<!-- /wp:paragraph --><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ansprechpartnerinnen</h2>\n<!-- /wp:heading --><!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Flaurita Maffokang, Teamleitung: <a href=\"mailto:maffokang@afropa.org\">maffokang@afropa.org</a>, <a href=\"tel:+4915227533908\">0152 2753 3908</a></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Mary Gomes, Projektassistenz: <a href=\"mailto:gomes@afropa.org\">gomes@afropa.org</a>, <a href=\"tel:+4915221950914\">0152 2195 0914</a></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Natercia Nhampossa, Catering: <a href=\"mailto:nhampossa@afropa.org\">nhampossa@afropa.org</a>, <a href=\"tel:+4915904131566\">0159 0413 1566</a></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Women of Colour: <a href=\"mailto:womenofcolour@afropa.org\">womenofcolour@afropa.org</a></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->"
+  },
+  {
+   "pfad": "projekte/wasser-fuer-uganda",
+   "titel": "Wasser für Uganda",
+   "beschreibung": "Wasserversorgung und Hygiene im Distrikt Kitgum, mit der Frauenorganisation FOWAC.",
+   "reihenfolge": 1,
+   "inhalt": "<!-- wp:paragraph -->\n<p>Im Distrikt Kitgum in Norduganda gehen Frauen und Kinder oft mehrmals täglich 3 bis 5 Kilometer zur nächsten Wasserstelle. Das kostet Zeit und Schulbildung und setzt sie auf dem Weg Gewalt aus.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p>Gemeinsam mit der Frauenorganisation FOWAC arbeiten wir an einer gemeindebasierten Wasserversorgung mit Hygienearbeit. Gefördert wird das Projekt von der Stiftung Nord-Süd-Brücken, anteilig mit Steuermitteln des Freistaates Sachsen.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph -->\n<p><strong>Helfen:</strong> <a href=\"/spenden/\">Spende</a> mit dem Verwendungszweck „Uganda braucht sauberes Wasser“.</p>\n<!-- /wp:paragraph --><!-- wp:paragraph {\"className\":\"todo\"} -->\n<p class=\"todo\"><strong>Noch zu ergänzen:</strong> Aktueller Projektstand und vorgeschriebene Förderlogos.</p>\n<!-- /wp:paragraph -->"
+  }
+ ],
+ "termine": [
+  {
+   "slug": "2025-10-22-faktencheck",
+   "titel": "Faktencheck Dresden",
+   "beschreibung": "Medienveranstaltung zum Prüfen von Informationen.",
+   "start": "2025-10-22T00:00",
+   "ganztags": "1",
+   "inhalt": "<!-- wp:paragraph -->\n<p>Medienveranstaltung zum Prüfen von Informationen.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "slug": "2025-10-25-feijoada",
+   "titel": "Feijoada, Samba und Forró",
+   "beschreibung": "Brasilianischer Abend mit Essen, Musik und Tanz.",
+   "start": "2025-10-25T20:00",
+   "ganztags": "",
+   "inhalt": "<!-- wp:paragraph -->\n<p>Brasilianischer Abend mit Essen, Musik und Tanz.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "slug": "2025-10-28-venezuela",
+   "titel": "Venezolanische Familien in Deutschland",
+   "beschreibung": "Gespräch über Bildung, Sprache und Integration.",
+   "start": "2025-10-28T16:00",
+   "ganztags": "",
+   "inhalt": "<!-- wp:paragraph -->\n<p>Gespräch über Bildung, Sprache und Integration.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "slug": "2026-01-27-venezuela",
+   "titel": "Venezolanisch-deutscher Nachmittag",
+   "beschreibung": "Austausch zu Bildung, Sprache und Ankommen venezolanischer Familien.",
+   "start": "2026-01-27T16:00",
+   "ganztags": "",
+   "inhalt": "<!-- wp:paragraph -->\n<p>Austausch zu Bildung, Sprache und Ankommen venezolanischer Familien.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "slug": "2026-10-19-stabilzusammen",
+   "titel": "Arbeitstreffen StabilZusammen",
+   "beschreibung": "Treffen im Rahmen des Projekts StabilZusammen mit Partnerorganisationen.",
+   "start": "2026-10-19T00:00",
+   "ganztags": "1",
+   "inhalt": "<!-- wp:paragraph -->\n<p>Treffen im Rahmen des Projekts StabilZusammen mit Partnerorganisationen.</p>\n<!-- /wp:paragraph -->"
+  }
+ ],
+ "menue": [
+  {
+   "titel": "Weltclub & Café",
+   "pfad": "weltclub"
+  },
+  {
+   "titel": "Termine",
+   "pfad": "veranstaltungen"
+  },
+  {
+   "titel": "Beratung",
+   "pfad": "beratung"
+  },
+  {
+   "titel": "Projekte",
+   "pfad": "projekte"
+  },
+  {
+   "titel": "Über uns",
+   "pfad": "ueber-uns"
+  },
+  {
+   "titel": "Mitmachen",
+   "pfad": "mitmachen"
+  },
+  {
+   "titel": "Spenden",
+   "pfad": "spenden"
+  }
+ ]
+}

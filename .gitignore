@@ -3,3 +3,4 @@ resources/
 node_modules/
 import/
 .hugo_build.lock
+wordpress/dist/
