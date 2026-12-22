@@ -8,12 +8,15 @@ permissions: { contents: read }
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      DEPLOY: ${{ secrets.SSH_TARGET != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci && npm run build
       - name: Upload per rsync (Secrets im Repository hinterlegen)
+        if: env.DEPLOY == 'true'
         env:
           KEY: ${{ secrets.SSH_KEY }}
           HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
