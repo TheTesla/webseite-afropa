@@ -3,6 +3,8 @@ defined('ABSPATH') || exit;
 
 add_action('after_setup_theme', function () {
     add_theme_support('title-tag');
+    add_theme_support('custom-logo');
+    add_theme_support('post-thumbnails');
     add_theme_support('html5', ['style', 'script']);
     register_nav_menus(['haupt' => 'Hauptmenü']);
 });
@@ -21,8 +23,9 @@ add_action('wp_head', function () {
 function weltclub_termin_karte(): void {
     $start = weltclub_termin_start(get_the_ID());
     ?>
-    <li class="card"><p class="date"><time datetime="<?php echo esc_attr($start->format('Y-m-d')); ?>"><?php echo esc_html(wp_date('j. F Y', $start->getTimestamp())); ?></time></p>
-    <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3><p><?php echo esc_html(get_the_excerpt()); ?></p></li>
+    <li class="row<?php echo has_post_thumbnail() ? ' has-img' : ''; ?>"><?php the_post_thumbnail('large', ['loading' => 'lazy']); ?>
+    <div><p class="date"><time datetime="<?php echo esc_attr($start->format('Y-m-d')); ?>"><?php echo esc_html(wp_date('j. F Y', $start->getTimestamp())); ?></time></p>
+    <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3><p><?php echo esc_html(get_the_excerpt()); ?></p></div></li>
     <?php
 }
 
@@ -37,7 +40,7 @@ function weltclub_termine(string $wann, int $anzahl = -1): WP_Query {
 }
 
 function weltclub_liste(WP_Query $q): void {
-    echo '<ul class="grid">';
+    echo '<ul class="rows">';
     while ($q->have_posts()) { $q->the_post(); weltclub_termin_karte(); }
     echo '</ul>';
     wp_reset_postdata();

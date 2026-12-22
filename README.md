@@ -52,3 +52,7 @@ Eindeutige Titel und Beschreibungen, Canonical, Sitemap, RSS, schema.org (NGO, C
 ## WordPress-Variante
 
 Siehe [wordpress/README.md](wordpress/README.md).
+
+## Logo und Fotos
+
+Logo als `assets/images/logo.png` ablegen. Bild zu einem Termin: Datei nach `assets/images/`, im Termin `image: datei.jpg` und `imageAlt: "Beschreibung"`. In WordPress: Logo im Customizer, Fotos als Beitragsbild des Termins.

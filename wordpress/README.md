@@ -10,6 +10,7 @@
 3. Design > Themes > `weltclub-theme.zip` hochladen und aktivieren
 4. Werkzeuge > **Weltclub einrichten** > Jetzt einrichten
 5. Beispielseite und „Hallo Welt“-Beitrag löschen
+6. Einstellungen > Allgemein: Sprache der Website auf Deutsch stellen
 
 ## Auf der bestehenden Website
 

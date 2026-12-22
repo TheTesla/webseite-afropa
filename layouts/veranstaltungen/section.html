@@ -1,7 +1,7 @@
 {{ define "main" }}<h1>{{ .Title }}</h1>{{ .Content }}
 <h2>Demnächst</h2>
 {{ $next := where .Pages "Date" "ge" (now.AddDate 0 0 -1) }}
-{{ with $next }}<ul class="grid">{{ range .ByDate }}{{ partial "event-card.html" . }}{{ end }}</ul>
+{{ with $next }}<ul class="rows">{{ range .ByDate }}{{ partial "event-card.html" . }}{{ end }}</ul>
 {{ else }}<p>Gerade ist kein neuer Termin eingetragen. Aktuelles steht auf <a href="{{ site.Params.instagram }}" rel="noopener">Instagram</a>.</p>{{ end }}
 <h2>Rückblick</h2>
-<ul class="grid">{{ range (where .Pages "Date" "lt" (now.AddDate 0 0 -1)).ByDate.Reverse }}{{ partial "event-card.html" . }}{{ end }}</ul>{{ end }}
+<ul class="rows">{{ range (where .Pages "Date" "lt" (now.AddDate 0 0 -1)).ByDate.Reverse }}{{ partial "event-card.html" . }}{{ end }}</ul>{{ end }}

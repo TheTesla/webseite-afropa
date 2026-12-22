@@ -39,30 +39,90 @@ facebook = ["https://www.facebook.com/WeltclubDresden/", "https://www.facebook.c
 instagram = "https://www.instagram.com/afropa_ev_weltclub_dresden/"
 
 [[menus.main]]
-name = "Weltclub & Café"
-pageRef = "/weltclub"
+identifier = "afropa"
+name = "Afropa"
+url = "/"
 weight = 1
 [[menus.main]]
-name = "Termine"
-pageRef = "/veranstaltungen"
-weight = 2
-[[menus.main]]
-name = "Beratung"
-pageRef = "/beratung"
-weight = 3
-[[menus.main]]
-name = "Projekte"
-pageRef = "/projekte"
-weight = 4
-[[menus.main]]
+identifier = "ueber"
 name = "Über uns"
 pageRef = "/ueber-uns"
+weight = 2
+parent = "afropa"
+[[menus.main]]
+identifier = "jorge"
+name = "Jorge Gomondai"
+pageRef = "/jorge-gomondai"
+weight = 3
+parent = "afropa"
+[[menus.main]]
+identifier = "beratung"
+name = "Beratung"
+pageRef = "/beratung"
+weight = 4
+[[menus.main]]
+identifier = "weltclub"
+name = "Weltclub"
+pageRef = "/weltclub"
 weight = 5
 [[menus.main]]
+identifier = "cafe"
+name = "Café"
+pageRef = "/weltclub"
+weight = 6
+parent = "weltclub"
+[[menus.main]]
+identifier = "glueck"
+name = "Café Glück"
+pageRef = "/cafe-glueck"
+weight = 7
+[[menus.main]]
+identifier = "projekte"
+name = "Projekte"
+pageRef = "/projekte"
+weight = 8
+[[menus.main]]
+identifier = "aus"
+name = "Ausstellungen und Konzerte"
+pageRef = "/projekte/ausstellungen-und-konzerte"
+weight = 9
+parent = "projekte"
+[[menus.main]]
+identifier = "wasser"
+name = "Wasserprojekte in Uganda"
+pageRef = "/projekte/wasser-fuer-uganda"
+weight = 10
+parent = "projekte"
+[[menus.main]]
+identifier = "swc"
+name = "Solidarity Women's Club"
+pageRef = "/projekte/solidarity-womens-club"
+weight = 11
+parent = "projekte"
+[[menus.main]]
+identifier = "kids"
+name = "Weltclub Kids"
+pageRef = "/projekte/kigra"
+weight = 12
+parent = "projekte"
+[[menus.main]]
+identifier = "alt"
+name = "Abgeschlossene Projekte"
+pageRef = "/projekte/abgeschlossene-projekte"
+weight = 13
+parent = "projekte"
+[[menus.main]]
+identifier = "mit"
 name = "Mitmachen"
 pageRef = "/mitmachen"
-weight = 6
+weight = 14
 [[menus.main]]
+identifier = "kal"
+name = "Kalender"
+pageRef = "/veranstaltungen"
+weight = 15
+[[menus.main]]
+identifier = "spenden"
 name = "Spenden"
 pageRef = "/spenden"
-weight = 7
+weight = 16

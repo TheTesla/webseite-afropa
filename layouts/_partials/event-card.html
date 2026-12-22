@@ -1,1 +1,3 @@
-<li class="card"><p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_long" .Date }}</time></p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></li>
+{{- $img := "" }}{{ with .Params.image }}{{ $img = resources.Get (printf "images/%s" .) }}{{ end -}}
+<li class="row{{ if $img }} has-img{{ end }}">{{ with $img }}{{ $s := . }}{{ if gt .Width 900 }}{{ $s = .Resize "900x webp q75" }}{{ end }}<img src="{{ $s.RelPermalink }}" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ $.Params.imageAlt }}" loading="lazy">{{ end }}
+<div><p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_long" .Date }}</time></p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p></div></li>

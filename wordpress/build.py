@@ -50,19 +50,32 @@ for md in sorted((ROOT / "content").rglob("*.md")):
         inhalt = blocks(artikel(pfad))
     seiten.append({"pfad": pfad, "titel": f["title"], "beschreibung": f["description"], "reihenfolge": int(f.get("weight", 0)), "inhalt": inhalt})
 
-# Startseite: alles aus <main> außer Überschrift und Terminliste
-haupt = attribute(re.search(r"<main[^>]*>(.*)</main>", lies(""), re.S)[1])
-haupt = re.sub(r"<h1>.*?</h1>", "", haupt, flags=re.S)
-haupt = re.sub(r"<h2[^>]*>Zuletzt im Weltclub</h2>\s*<ul class=\"grid\">.*?</ul>", "", haupt, flags=re.S)
-seiten.append({"pfad": "start", "titel": "Start", "beschreibung": "", "reihenfolge": 0, "inhalt": f"<!-- wp:html -->\n{haupt.strip()}\n<!-- /wp:html -->"})
+# Startseite: der redaktionelle Teil unter den Terminen
+haupt = attribute(re.search(r'<div class="?home-content"?>(.*?)</div>\s*</main>', lies(""), re.S)[1])
+seiten.append({"pfad": "start", "titel": "Start", "beschreibung": "", "reihenfolge": 0, "inhalt": blocks(haupt)})
 seiten.sort(key=lambda s: s["pfad"].count("/"))  # Elternseiten zuerst
 
-menue = [{"titel": t, "pfad": p} for t, p in [("Weltclub & Café", "weltclub"), ("Termine", "veranstaltungen"), ("Beratung", "beratung"),
-         ("Projekte", "projekte"), ("Über uns", "ueber-uns"), ("Mitmachen", "mitmachen"), ("Spenden", "spenden")]]
+menue = [dict(zip(("id", "titel", "pfad", "eltern"), m)) for m in [
+         ('afropa', 'Afropa', 'start', None),
+         ('ueber', 'Über uns', 'ueber-uns', 'afropa'),
+         ('jorge', 'Jorge Gomondai', 'jorge-gomondai', 'afropa'),
+         ('beratung', 'Beratung', 'beratung', None),
+         ('weltclub', 'Weltclub', 'weltclub', None),
+         ('cafe', 'Café', 'weltclub', 'weltclub'),
+         ('glueck', 'Café Glück', 'cafe-glueck', None),
+         ('projekte', 'Projekte', 'projekte', None),
+         ('aus', 'Ausstellungen und Konzerte', 'projekte/ausstellungen-und-konzerte', 'projekte'),
+         ('wasser', 'Wasserprojekte in Uganda', 'projekte/wasser-fuer-uganda', 'projekte'),
+         ('swc', "Solidarity Women's Club", 'projekte/solidarity-womens-club', 'projekte'),
+         ('kids', 'Weltclub Kids', 'projekte/kigra', 'projekte'),
+         ('alt', 'Abgeschlossene Projekte', 'projekte/abgeschlossene-projekte', 'projekte'),
+         ('mit', 'Mitmachen', 'mitmachen', None),
+         ('kal', 'Kalender', 'veranstaltungen', None),
+         ('spenden', 'Spenden', 'spenden', None)]]
 (WP / "weltclub-kern/inhalte.json").write_text(json.dumps({"seiten": seiten, "termine": termine, "menue": menue}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 css = (ROOT / "assets/css/main.css").read_text()
-css += "nav a{color:var(--fg)}nav .current-menu-item>a{border-bottom:3px solid var(--accent);font-weight:700}.wp-block-table{margin:1rem 0}\n"
+css += ".wp-block-table{margin:1rem 0}.custom-logo{max-width:100%;height:auto}\n"
 (WP / "weltclub-theme/style.css").write_text((WP / "weltclub-theme/theme.css.head").read_text() + css)
 
 (WP / "dist").mkdir(exist_ok=True)

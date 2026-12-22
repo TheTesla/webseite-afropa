@@ -22,22 +22,20 @@
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 {{ if site.Params.vorschau }}<p class="preview"><strong>Entwurf zur Abstimmung.</strong> Dies ist nicht die offizielle Website. Die offizielle Seite ist <a href="https://afropa.org">afropa.org</a>.</p>{{ end }}
-<header><div class="w">
-<a class="logo" href="{{ "" | relURL }}">Weltclub<span>.</span>Dresden</a>
-<nav aria-label="Hauptmenü"><ul>
+<header><nav aria-label="Hauptmenü"><ul>
 {{- range site.Menus.main }}
-<li><a href="{{ .URL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ else if and $.Section (strings.HasPrefix $.RelPermalink .URL) }} aria-current="true"{{ end }}>{{ .Name }}</a></li>
+<li>{{ partial "menu-link.html" (dict "e" . "p" $) }}{{ with .Children }}<ul>{{ range . }}<li>{{ partial "menu-link.html" (dict "e" . "p" $) }}</li>{{ end }}</ul>{{ end }}</li>
 {{- end }}
-</ul></nav>
-</div></header>
+</ul></nav></header>
 <main id="inhalt" class="w">
 {{ if not .IsHome }}<nav class="crumbs" aria-label="Brotkrumen"><a href="{{ "" | relURL }}">Start</a>{{ range .Ancestors.Reverse }}{{ if not .IsHome }} › <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }} › {{ .Title }}</nav>{{ end }}
 {{ block "main" . }}{{ end }}
 </main>
 <footer><div class="w grid">
-<address><strong>{{ site.Params.org }}</strong><br>{{ site.Params.street }}<br>{{ site.Params.zip }} {{ site.Params.city }}-Neustadt<br><a href="tel:{{ site.Params.phoneIntl | safeURL }}">{{ site.Params.phone }}</a><br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></address>
-<div><strong>Folgen</strong><br><a href="{{ site.Params.instagram }}" rel="noopener">Instagram</a><br><a href="{{ index site.Params.facebook 0 }}" rel="noopener">Facebook Weltclub</a><br><a href="{{ index site.Params.facebook 1 }}" rel="noopener">Facebook Afropa</a><br><a href="{{ "index.xml" | relURL }}">RSS-Feed</a></div>
-<div><strong>Rechtliches</strong><br><a href="{{ "impressum/" | relURL }}">Impressum</a><br><a href="{{ "datenschutz/" | relURL }}">Datenschutz</a><br><a href="{{ "barrierefreiheit/" | relURL }}">Barrierefreiheit</a></div>
-</div></footer>
+<address><strong>Afropa e.V.</strong><br>{{ site.Params.street }}<br>{{ site.Params.zip }} {{ site.Params.city }}, Deutschland<br>Tel. <a href="tel:{{ site.Params.phoneIntl | safeURL }}">{{ site.Params.phone }}</a><br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></address>
+<address><strong>Weltclub – Interkulturelles Zentrum</strong><br>{{ site.Params.street }}<br>{{ site.Params.zip }} {{ site.Params.city }}<br><a href="{{ "ueber-uns/" | relURL }}">Über uns</a><br><a href="{{ "jorge-gomondai/" | relURL }}">Jorge Gomondai</a></address>
+<div><strong><a href="{{ "spenden/" | relURL }}">Spenden</a></strong><br>Afropa e.V.<br>{{ site.Params.bank }}<br>IBAN: {{ site.Params.iban }}<br>BIC: {{ site.Params.bic }}</div>
+<div><a href="{{ "datenschutz/" | relURL }}">Datenschutz</a><br><a href="{{ "impressum/" | relURL }}">Impressum</a><br><a href="{{ "barrierefreiheit/" | relURL }}">Barrierefreiheit</a><br><a href="https://vielfa.lt" rel="noopener">vielfa.lt</a></div>
+</div><div class="bar"><div class="w"><a href="{{ index site.Params.facebook 1 }}" rel="noopener">Facebook</a><a href="{{ site.Params.instagram }}" rel="noopener">Instagram</a></div></div></footer>
 </body>
 </html>

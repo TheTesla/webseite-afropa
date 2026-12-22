@@ -32,11 +32,13 @@ function weltclub_einrichten(): array {
     }
     if (!wp_get_nav_menu_object('Weltclub Hauptmenü')) {
         $menu = wp_create_nav_menu('Weltclub Hauptmenü');
+        $ids = [];
         foreach ($daten['menue'] as $i => $m) {
             $seite = get_page_by_path($m['pfad']);
-            wp_update_nav_menu_item($menu, 0, ['menu-item-title' => $m['titel'], 'menu-item-status' => 'publish', 'menu-item-position' => $i + 1]
+            $ids[$m['id']] = wp_update_nav_menu_item($menu, 0, ['menu-item-title' => $m['titel'], 'menu-item-status' => 'publish', 'menu-item-position' => $i + 1,
+                'menu-item-parent-id' => $m['eltern'] ? $ids[$m['eltern']] : 0]
                 + ($seite ? ['menu-item-type' => 'post_type', 'menu-item-object' => 'page', 'menu-item-object-id' => $seite->ID]
-                          : ['menu-item-type' => 'custom', 'menu-item-url' => home_url('/' . $m['pfad'] . '/')]));
+                          : ['menu-item-type' => 'custom', 'menu-item-url' => home_url($m['pfad'] === 'start' ? '/' : '/' . $m['pfad'] . '/')]));
         }
         $orte = get_theme_mod('nav_menu_locations', []);
         if (empty($orte['haupt'])) { set_theme_mod('nav_menu_locations', ['haupt' => $menu] + $orte); }
