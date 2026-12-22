@@ -1,0 +1,68 @@
+baseURL = "https://afropa.org/"
+locale = "de-DE"
+title = "Weltclub Dresden – Afropa e.V."
+timeZone = "Europe/Berlin"
+enableRobotsTXT = true
+buildFuture = true
+disableKinds = ["taxonomy", "term"]
+
+[outputs]
+home = ["html", "rss", "htaccess"]
+section = ["html"]
+[outputFormats.htaccess]
+mediaType = "text/plain"
+baseName = ".htaccess"
+isPlainText = true
+notAlternative = true
+[mediaTypes."text/plain"]
+suffixes = [""]
+delimiter = ""
+
+[minify]
+minifyOutput = true
+
+[params]
+description = "Interkulturelles Zentrum in der Dresdner Neustadt: Café, Veranstaltungen, Migrationsberatung und Projekte von Afropa e.V., Königsbrücker Straße 13."
+noindex = false
+org = "Afropa – Verein für afrikanisch-europäische Verständigung e.V."
+street = "Königsbrücker Straße 13"
+zip = "01099"
+city = "Dresden"
+phone = "0351 2780 8752"
+phoneIntl = "+4935127808752"
+email = "verein@afropa.org"
+iban = "DE78 8509 0000 3566 3210 08"
+bic = "GENODEF1DRS"
+bank = "Volksbank Dresden-Bautzen eG"
+paypal = "https://paypal.me/afropaev"
+facebook = ["https://www.facebook.com/WeltclubDresden/", "https://www.facebook.com/AfropaEv"]
+instagram = "https://www.instagram.com/afropa_ev_weltclub_dresden/"
+
+[[menus.main]]
+name = "Weltclub & Café"
+pageRef = "/weltclub"
+weight = 1
+[[menus.main]]
+name = "Termine"
+pageRef = "/veranstaltungen"
+weight = 2
+[[menus.main]]
+name = "Beratung"
+pageRef = "/beratung"
+weight = 3
+[[menus.main]]
+name = "Projekte"
+pageRef = "/projekte"
+weight = 4
+[[menus.main]]
+name = "Über uns"
+pageRef = "/ueber-uns"
+weight = 5
+[[menus.main]]
+name = "Mitmachen"
+pageRef = "/mitmachen"
+weight = 6
+[[menus.main]]
+name = "Spenden"
+pageRef = "/spenden"
+weight = 7

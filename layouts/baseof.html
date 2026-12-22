@@ -1,0 +1,42 @@
+{{- $css := resources.Get "css/main.css" | minify -}}
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{- $title := cond .IsHome site.Title (printf "%s | Weltclub Dresden" .Title) }}
+{{- $desc := .Description | default site.Params.description }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+{{ if or site.Params.noindex (eq .Kind "404") }}<meta name="robots" content="noindex">{{ else }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Termine und Neuigkeiten" href="/index.xml">
+<style>{{ $css.Content | safeCSS }}</style>
+{{ partial "schema.html" . }}
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header><div class="w">
+<a class="logo" href="/">Weltclub<span>.</span>Dresden</a>
+<nav aria-label="Hauptmenü"><ul>
+{{- range site.Menus.main }}
+<li><a href="{{ .URL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ else if and $.Section (strings.HasPrefix $.RelPermalink .URL) }} aria-current="true"{{ end }}>{{ .Name }}</a></li>
+{{- end }}
+</ul></nav>
+</div></header>
+<main id="inhalt" class="w">
+{{ if not .IsHome }}<nav class="crumbs" aria-label="Brotkrumen"><a href="/">Start</a>{{ range .Ancestors.Reverse }}{{ if not .IsHome }} › <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }} › {{ .Title }}</nav>{{ end }}
+{{ block "main" . }}{{ end }}
+</main>
+<footer><div class="w grid">
+<address><strong>{{ site.Params.org }}</strong><br>{{ site.Params.street }}<br>{{ site.Params.zip }} {{ site.Params.city }}-Neustadt<br><a href="tel:{{ site.Params.phoneIntl | safeURL }}">{{ site.Params.phone }}</a><br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></address>
+<div><strong>Folgen</strong><br><a href="{{ site.Params.instagram }}" rel="noopener">Instagram</a><br><a href="{{ index site.Params.facebook 0 }}" rel="noopener">Facebook Weltclub</a><br><a href="{{ index site.Params.facebook 1 }}" rel="noopener">Facebook Afropa</a><br><a href="/index.xml">RSS-Feed</a></div>
+<div><strong>Rechtliches</strong><br><a href="/impressum/">Impressum</a><br><a href="/datenschutz/">Datenschutz</a><br><a href="/barrierefreiheit/">Barrierefreiheit</a></div>
+</div></footer>
+</body>
+</html>

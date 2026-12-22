@@ -1,0 +1,37 @@
+{{- $css := resources.Get "css/main.css" | minify | fingerprint -}}
+# Apache / LiteSpeed (z. B. All-Inkl, IONOS, Hetzner Webhosting)
+Options -Indexes
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://afropa.org%{REQUEST_URI} [R=301,L]
+# Alte Joomla-Adressen
+RewriteCond %{QUERY_STRING} option=com_ [NC]
+RewriteRule ^(index\.php)?$ https://afropa.org/? [R=301,L]
+# Alte WordPress-Adressen -> neue Adressen
+{{- range $old, $new := dict "uber-uns" "ueber-uns/" "jorge-gomondai" "jorge-gomondai/" "beratung" "beratung/" "weltclub" "weltclub/" "cafe" "weltclub/" "cafe-glueck" "cafe-glueck/" "projekte" "projekte/" "ausstellungen" "projekte/ausstellungen-und-konzerte/" "wasserprojekte-in-uganda" "projekte/wasser-fuer-uganda/" "solidarity-womens-club" "projekte/solidarity-womens-club/" "weltclub-kids" "projekte/kigra/" "abgeschlossene-projekte" "projekte/abgeschlossene-projekte/" "mitmachen" "mitmachen/" "events" "veranstaltungen/" "spenden" "spenden/" "datenschutz" "datenschutz/" "impressum" "impressum/" }}
+RewriteRule ^(index\.php/)?{{ $old }}/?$ /{{ $new }} [R=301,L]
+{{- end }}
+RewriteRule ^index\.php(/.*)?$ / [R=302,L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set Content-Security-Policy "default-src 'none'; connect-src 'self'; style-src '{{ $css.Data.Integrity }}'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+<FilesMatch "\.(avif|webp|jpg|png|svg)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.(html|xml)$">
+Header set Cache-Control "public, max-age=600"
+</FilesMatch>
+</IfModule>
+<IfModule mod_brotli.c>
+AddOutputFilterByType BROTLI_COMPRESS text/html text/css application/xml image/svg+xml
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/xml image/svg+xml
+</IfModule>

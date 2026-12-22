@@ -1,0 +1,25 @@
+# Baut bei jeder Änderung und täglich (damit "Demnächst" aktuell bleibt).
+name: Bauen und veröffentlichen
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "17 3 * * *" }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci && npm run build
+      - name: Upload per rsync (Secrets im Repository hinterlegen)
+        env:
+          KEY: ${{ secrets.SSH_KEY }}
+          HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          TARGET: ${{ secrets.SSH_TARGET }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$HOSTS" > ~/.ssh/known_hosts
+          rsync -az --delete public/ "$TARGET"

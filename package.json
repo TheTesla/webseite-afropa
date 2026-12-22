@@ -1,0 +1,10 @@
+{
+  "name": "weltclub-afropa",
+  "private": true,
+  "scripts": {
+    "dev": "hugo server",
+    "build": "hugo --gc --minify --cleanDestinationDir",
+    "preview-build": "hugo --gc --minify --cleanDestinationDir --environment staging"
+  },
+  "devDependencies": { "hugo-extended": "0.172.2" }
+}

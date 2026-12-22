@@ -1,0 +1,16 @@
+{{ define "main" }}
+<h1>Ein Haus für alle in der Dresdner Neustadt</h1>
+<p class="lead">Der Weltclub ist das interkulturelle Zentrum von Afropa e.V.: Café, Bühne, Treffpunkt und Beratung unter einem Dach, seit 2003 von Menschen aus Afrika und Dresden getragen und weitergebaut.</p>
+<p><a class="btn" href="/veranstaltungen/">Termine ansehen</a><a class="btn alt" href="/beratung/">Beratung finden</a></p>
+<ul class="grid">
+<li class="card"><h2>Weltclub Café</h2><p><strong>Freitag und Samstag, 17–23 Uhr</strong><br>{{ site.Params.street }}</p><p><a href="/weltclub/">Mehr zum Weltclub</a></p></li>
+<li class="card"><h2>Offene Sprechzeit</h2><p><strong>Mittwoch 9–12 und 14–16 Uhr<br>Freitag 9–12 Uhr</strong></p><p><a href="/beratung/">Migrationssozialarbeit Dresden-Nord</a></p></li>
+<li class="card"><h2>Café Glück</h2><p>Kaffee aus Kamerun und Küche aus mehreren Kontinenten, Alaunstraße 11.</p><p><a href="/cafe-glueck/">Zum Café Glück</a></p></li>
+</ul>
+<h2>Zuletzt im Weltclub</h2>
+<ul class="grid">{{ range first 3 (where site.RegularPages "Section" "veranstaltungen").ByDate.Reverse }}{{ partial "event-card.html" . }}{{ end }}</ul>
+<h2>Migration ist Teil der Lösung</h2>
+<p class="lead">Wir verstehen uns auch als politische Stimme für Menschen mit Migrations- und Fluchtgeschichte in Dresden. <a href="/ueber-uns/">Wofür wir stehen</a></p>
+<h2>Unterstützen</h2>
+<p><a class="btn" href="/spenden/">Spenden</a><a class="btn alt" href="/mitmachen/">Ehrenamtlich mitmachen</a></p>
+{{ end }}

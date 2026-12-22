@@ -1,0 +1,19 @@
+{{- $org := printf "%s#organisation" site.Home.Permalink -}}
+{{- $addr := dict "@type" "PostalAddress" "streetAddress" site.Params.street "postalCode" site.Params.zip "addressLocality" site.Params.city "addressCountry" "DE" -}}
+{{- $graph := slice -}}
+{{- if .IsHome -}}
+{{- $graph = $graph | append (dict "@type" "NGO" "@id" $org "name" site.Params.org "alternateName" "Afropa e.V." "url" site.Home.Permalink "email" site.Params.email "telephone" site.Params.phoneIntl "foundingDate" "2003" "address" $addr "sameAs" (append site.Params.instagram site.Params.facebook)) -}}
+{{- end -}}
+{{- if or .IsHome (eq .RelPermalink "/weltclub/") -}}
+{{- $graph = $graph | append (dict "@type" "CafeOrCoffeeShop" "@id" (printf "%sweltclub/#cafe" site.Home.Permalink) "name" "Weltclub Café" "url" (printf "%sweltclub/" site.Home.Permalink) "telephone" site.Params.phoneIntl "address" $addr "parentOrganization" (dict "@id" $org) "openingHoursSpecification" (dict "@type" "OpeningHoursSpecification" "dayOfWeek" (slice "Friday" "Saturday") "opens" "17:00" "closes" "23:00")) -}}
+{{- end -}}
+{{- if and (eq .Section "veranstaltungen") .IsPage -}}
+{{- $graph = $graph | append (dict "@type" "Event" "name" .Title "startDate" (.Date.Format "2006-01-02T15:04:05-07:00") "description" .Description "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" "location" (dict "@type" "Place" "name" "Weltclub Dresden" "address" $addr) "organizer" (dict "@type" "Organization" "name" (.Params.organizer | default "Afropa e.V.")) "url" .Permalink) -}}
+{{- end -}}
+{{- if not .IsHome -}}
+{{- $items := slice (dict "@type" "ListItem" "position" 1 "name" "Start" "item" site.Home.Permalink) -}}
+{{- range .Ancestors.Reverse -}}{{- if not .IsHome -}}{{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .Title "item" .Permalink) -}}{{- end -}}{{- end -}}
+{{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .Title "item" .Permalink) -}}
+{{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $items) -}}
+{{- end -}}
+{{- with $graph }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" . | jsonify | safeJS }}</script>{{ end -}}
