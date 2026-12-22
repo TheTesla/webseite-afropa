@@ -43,4 +43,8 @@ Eindeutige Titel und Beschreibungen, Canonical, Sitemap, RSS, schema.org (NGO, C
 
 ## Veröffentlichen
 
-`public/` auf einen Apache-Webspace laden; `.htaccess` liegt bei (HTTPS, Weiterleitungen, Sicherheits-Header, Caching). `.github/workflows/deploy.yml` baut täglich und lädt per rsync hoch (Secrets `SSH_KEY`, `SSH_KNOWN_HOSTS`, `SSH_TARGET`). GitHub Pages ignoriert `.htaccess`.
+`public/` auf einen Apache-Webspace laden; `.htaccess` liegt bei (HTTPS, Weiterleitungen, Sicherheits-Header, Caching). `.github/workflows/deploy.yml` (nur manuell gestartet) baut und lädt per rsync hoch (Secrets `SSH_KEY`, `SSH_KNOWN_HOSTS`, `SSH_TARGET`). GitHub Pages ignoriert `.htaccess`.
+
+## Vorschau auf GitHub Pages
+
+`.github/workflows/pages.yml` veröffentlicht bei jedem Push und täglich einen als Entwurf gekennzeichneten Stand mit `noindex`. Einmalig: Settings > Pages > Source: **GitHub Actions**. Die Sicherheits-Header und Weiterleitungen aus `.htaccess` wirken dort nicht.

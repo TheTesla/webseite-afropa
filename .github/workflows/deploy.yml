@@ -1,8 +1,6 @@
-# Baut bei jeder Änderung und täglich (damit "Demnächst" aktuell bleibt).
+# Produktiv-Deployment auf den eigenen Webspace, bewusst nur per Hand (Actions > Run workflow).
 name: Bauen und veröffentlichen
 on:
-  push: { branches: [main] }
-  schedule: [{ cron: "17 3 * * *" }]
   workflow_dispatch:
 permissions: { contents: read }
 jobs:

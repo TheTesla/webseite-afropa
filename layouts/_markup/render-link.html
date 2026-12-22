@@ -1,0 +1,1 @@
+<a href="{{ if and (hasPrefix .Destination "/") (not (hasPrefix .Destination "//")) }}{{ strings.TrimPrefix "/" .Destination | relURL }}{{ else }}{{ .Destination | safeURL }}{{ end }}">{{ .Text }}</a>
